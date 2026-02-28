@@ -30,7 +30,7 @@
     "@rollup/plugin-terser": "^0.4.4",
     "cross-env": "^10.1.0",
     "rimraf": "^6.1.0",
-    "rollup": "^4.52.5",
+    "rollup": "^4.59.0",
     "rollup-plugin-filesize": "^10.0.0"
   },
   "dependencies": {
